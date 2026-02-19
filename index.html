@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseWire News</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #ef4444;
+      --light: #f8fafc;
+      --gray: #64748b;
+    }* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--light);
+  color: var(--primary);
+  line-height: 1.6;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.logo span { color: var(--accent); }
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--gray);
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+nav a:hover { color: var(--accent); }
+
+.hero {
+  background: linear-gradient(120deg, #0f172a, #1e293b);
+  color: white;
+  padding: 60px 0;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.1);
+}
+
+.tag {
+  display: inline-block;
+  background: #fee2e2;
+  color: var(--accent);
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.card h3 { margin-bottom: 8px; }
+
+.section-title {
+  font-size: 1.8rem;
+  margin: 30px 0 16px;
+  border-left: 4px solid var(--accent);
+  padding-left: 10px;
+}
+
+footer {
+  background: var(--primary);
+  color: white;
+  padding: 40px 0;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.search-box {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  width: 200px;
+}
+
+@media (max-width: 640px) {
+  .hero h1 { font-size: 2rem; }
+  nav { width: 100%; display: flex; justify-content: space-around; }
+  nav a { margin-left: 0; }
+  .search-box { width: 100%; }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <div class="container nav">
+      <div class="logo">Pulse<span>Wire</span></div>
+      <nav>
+        <a href="#news">News</a>
+        <a href="#gossip">Gossip</a>
+        <a href="#analysis">Analysis</a>
+        <a href="#opinion">Opinion</a>
+      </nav>
+      <input id="search" class="search-box" placeholder="Search articles..." />
+    </div>
+  </header>  <section class="hero">
+    <div class="container">
+      <h1>Breaking Stories. Sharp Analysis. Real Talk.</h1>
+      <p>Your modern source for news, gossip, analysis and opinion.</p>
+    </div>
+  </section>  <main class="container"><h2 id="news" class="section-title">News</h2>
+<div class="grid">
+  <article class="card">
+    <span class="tag">Breaking</span>
+    <h3>Major Policy Shift Announced</h3>
+    <p>Government unveils sweeping reforms expected to impact millions nationwide.</p>
+  </article>
+  <article class="card">
+    <span class="tag">Update</span>
+    <h3>Markets React to Economic Signals</h3>
+    <p>Investors show mixed reactions following the latest financial data release.</p>
+  </article>
+</div>
+
+<h2 id="gossip" class="section-title">Gossip</h2>
+<div class="grid">
+  <article class="card">
+    <span class="tag">Trending</span>
+    <h3>Celebrity Sighting Sparks Buzz</h3>
+    <p>Fans go wild after a surprise public appearance in the city.</p>
+  </article>
+  <article class="card">
+    <span class="tag">Viral</span>
+    <h3>Social Media Drama Heats Up</h3>
+    <p>A heated online exchange has everyone picking sides.</p>
+  </article>
+</div>
+
+<h2 id="analysis" class="section-title">Analysis</h2>
+<div class="grid">
+  <article class="card">
+    <span class="tag">Deep Dive</span>
+    <h3>What the New Budget Really Means</h3>
+    <p>We break down the numbers and examine the real winners and losers.</p>
+  </article>
+  <article class="card">
+    <span class="tag">Insight</span>
+    <h3>Regional Politics: The Hidden Forces</h3>
+    <p>Behind-the-scenes dynamics shaping the current political climate.</p>
+  </article>
+</div>
+
+<h2 id="opinion" class="section-title">Opinion</h2>
+<div class="grid">
+  <article class="card">
+    <span class="tag">Editorial</span>
+    <h3>Time for Leaders to Step Up</h3>
+    <p>Bold decisions—not rhetoric—will define the next chapter.</p>
+  </article>
+  <article class="card">
+    <span class="tag">Commentary</span>
+    <h3>The Culture Shift We Can't Ignore</h3>
+    <p>Society is changing fast. Are institutions keeping pace?</p>
+  </article>
+</div>
+
+  </main>  <footer>
+    <div class="container">
+      <p>© 2026 PulseWire News. All rights reserved.</p>
+    </div>
+  </footer>  <script>
+    const searchInput = document.getElementById('search');
+    const cards = document.querySelectorAll('.card');
+
+    searchInput.addEventListener('input', () => {
+      const term = searchInput.value.toLowerCase();
+      cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        card.style.display = text.includes(term) ? 'block' : 'none';
+      });
+    });
+  </script></body>
+</html>
